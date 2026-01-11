@@ -1,0 +1,155 @@
+body{
+    background-color: rgb(211, 224, 224);
+    margin: 0%;
+    padding: 0%;
+}
+.nav{
+    background-color: white;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    
+}
+.img{
+    margin-top: 15px;
+    margin-left: 30px;
+}
+.search{
+    width: 710px;
+    height: 45px;
+    /* border-radius:7px; */
+    border-color: white;
+    background-color: rgb(206, 232, 232);
+    border-width:0px 0px 0px 0px;
+    outline-style: none;
+    
+    border-top-right-radius: 7px;
+    border-bottom-right-radius: 7px;
+
+    
+  
+}
+.searchbar{
+    margin-top: 10px;
+    margin-left: 60px;
+    
+    
+}
+
+::placeholder{
+    
+    padding-left: 5px;
+    font-size: 17px;
+    color: rgb(138, 134, 134);
+    font-family: inter_regular, fallback-inter_regular, Arial, sans-serif;
+
+}
+.button{
+    height: 45px;
+    margin-top: 10px;
+    margin-left: -746px;
+ 
+    border-color: white;
+    background-color: rgb(206, 232, 232);
+    /* border-radius: 7px; */
+     border-width:0px 0px 0px 0px;
+     border-top-left-radius: 7px;
+     border-bottom-left-radius: 7px;
+}
+
+.logind{
+    margin-left: 730px;
+    margin-top: 5px;
+    display: flex;
+   
+    
+
+    
+}
+.but{
+    background-color: white;
+    border-color: white;
+    border-width: 0px;
+    display: flex;
+    cursor: pointer;
+    border-radius: 7px;
+    width: 140px;
+    height: 50px;
+    
+}
+
+.logimg{
+    background-color: white;
+    border-color: white;
+    margin-left: 10px;
+    margin-top: 10px;
+    border-radius: 15px;
+
+
+}
+
+
+
+.p{
+    margin-left: 10px;
+    font-size: 17px;
+}
+
+.divcart{
+    margin-top: 15px;
+    margin-left: 10px;
+}
+
+.butcart{
+    display: flex;
+    background-color: white;
+    border-color: white;
+    border-width: 0px;
+    cursor: pointer;
+}
+.imgcart{
+    margin-top: 5px;
+}
+.pcart{
+    margin-left: 8px;
+    font-size: 17px;
+    margin-top: 7px;
+}
+
+.divsel{
+    margin-top: 15px;
+    margin-left: 25px;
+
+}
+.butsel{
+     display: flex;
+    background-color: white;
+    border-color: white;
+    border-width: 0px;
+    cursor: pointer;
+}
+
+
+.imgsel{
+      margin-top: -10px;
+
+}
+.psel{
+     margin-left: 8px;
+    font-size: 17px;
+    margin-top: 7px;
+}
+
+.butthree{
+     display: flex;
+    background-color: white;
+    border-color: white;
+    border-width: 0px;
+    cursor: pointer;
+}
+.divthree{
+     margin-top: 20px;
+    margin-left: 30px;
+}
+
+

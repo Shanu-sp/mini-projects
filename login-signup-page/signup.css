@@ -1,0 +1,262 @@
+body{
+    background-color: black;
+
+}
+.main{
+    background-color: rgb(66, 65, 65);
+    width: 600px;
+    height: 550px;
+    margin-top: 70px;
+    margin-left: 500px;
+    border-radius: 7px 7px 7px 7px;
+}
+.reg{
+    color: rgb(193, 189, 189);
+    margin-left: 240px;
+    padding-top: 30px;
+}
+
+.google{
+    width: 150px;
+    height: 60px;
+    background-color: dimgray;
+    margin-left: 120px;
+    cursor: pointer;
+    border-radius: 7px 7px 7px 7px;
+}
+.facebook{
+    width: 150px;
+    height: 60px;
+    background-color: dimgray;
+    margin-left: 300px;
+    margin-top: -60px;
+    border-radius: 7px 7px 7px 7px;
+    cursor: pointer;
+
+}
+.svggoogle{
+    padding-top: 5px;
+    margin-left: 5px;
+    
+}
+.textgoogle{
+    padding-left: 60px;
+    margin-top: -40px;
+    font-size: 20px;
+}
+.svgfacebook{
+     padding-top: 5px;
+    margin-left: 5px;
+
+}
+.textfacebook{
+    padding-left: 60px;
+    margin-top: -40px;
+    font-size: 20px;
+
+}
+.message{
+    color: yellow;
+    width: 250px;
+    height: 300px;
+    background-color: rgb(101, 99, 99);
+    text-align: center;
+    margin-left: 60px;
+    border-radius: 7px 7px 7px 7px;
+    box-shadow: yellow 2px 2px 2px 2px;
+    font-size: 25px;
+}
+/* .welcome{
+    color: yellow;
+    font-family: fantasy;
+    font-size: 45px;
+    margin-left: 50px;
+    margin-top: 100px;
+} */
+.first{
+   padding-top: 40px;
+   font-size: 22px;
+}
+.swerg{
+    color: yellow;
+    font-size: 85px;
+    font-family: fantasy;
+    margin-left: 50px;
+    margin-top: 50px;
+}
+.malabar{
+    padding-top: 40px;
+} 
+
+.firstname{
+    width: 240px;
+    height: 40px;
+    background-color: rgb(233, 233, 96);
+    text-align: center;
+    margin-left: 25px;
+    margin-top: 20px;
+    cursor:auto;
+    border-radius: 7px 7px 7px 7px;
+    
+   
+}
+.fn{
+    font-size: 20px;
+    margin-top: -38px;
+}
+
+.lastname{
+    width: 240px;
+    height: 40px;
+    background-color: rgb(233, 233, 96);
+    text-align: center;
+    margin-left: 25px;
+    margin-top: 30px;
+    cursor:auto;
+    border-radius: 7px 7px 7px 7px;
+    
+   
+}
+.ln{
+    margin-top: -38px;
+    font-size: 20px;
+}
+
+.username{
+    width: 500px;
+    height: 40px;
+    background-color: rgb(233, 233, 96);
+    text-align: center;
+    margin-left: 25px;
+    margin-top: 30px;
+    cursor:auto;
+    border-radius: 7px 7px 7px 7px;
+    
+   
+}
+.un{
+    margin-top: -38px;
+    font-size: 20px;
+}
+
+.email{
+    width: 500px;
+    height: 40px;
+    background-color: rgb(233, 233, 96);
+    text-align: center;
+    margin-left: 25px;
+    margin-top: 30px;
+    cursor:auto;
+    border-radius: 7px 7px 7px 7px;
+    
+   
+}
+.en{
+   margin-top: -38px;
+    font-size: 20px;
+}
+
+.password{
+    width: 500px;
+    height: 40px;
+    background-color: rgb(233, 233, 96);
+    text-align: center;
+    margin-left: 25px;
+    margin-top: 30px;
+    cursor:auto;
+    border-radius: 7px 7px 7px 7px;
+    
+   
+}
+.pn{
+    margin-top: -38px;
+    font-size: 20px;
+}
+
+.sign{
+    width: 400px;
+    height: 40px;
+    background-color:rgb(28, 138, 234);
+    text-align: center;
+    margin-left: 80px;
+    margin-top: 40px;
+    cursor:pointer;
+    border-radius: 7px 7px 7px 7px;
+    
+   
+}
+.up{
+    padding-top: 7px;
+    font-size: 20px;
+}
+
+::placeholder{
+    font-size: 20px;
+    color: black;
+}
+
+.logopass{
+    background-color:white;
+    width: 30px;
+    height: 40px;
+    margin-left: -510px;
+    padding-top: -50px;
+}
+
+.logoemail{
+    background-color:white;
+    width: 30px;
+    height: 40px;
+    margin-left: -500px;
+}
+.logouser{
+    background-color:white;
+    width: 30px;
+    height: 40px;
+    margin-left: -500px;
+}
+.logofirst{
+    background-color:white;
+    width: 30px;
+    height: 40px;
+    margin-left: -241px;
+}
+.logolast{
+    background-color:white;
+    width: 30px;
+    height: 40px;
+    margin-left: -241px;
+}
+
+.lineone{
+    width: 5px;
+    height: 500px;
+    background-color: yellow;
+    margin-left: 1200px;
+    margin-top: -520px;
+}
+
+.linetwo{
+    width: 5px;
+    height: 500px;
+    background-color: yellow;
+    margin-left: 1300px;
+    margin-top: -520px;
+}
+
+
+.linethree{
+    width: 5px;
+    height: 500px;
+    background-color: yellow;
+    margin-left: 1400px;
+    margin-top: -520px;
+}
+
+.or{
+    color: white;
+    margin-left: 278px;
+}
+
+
+

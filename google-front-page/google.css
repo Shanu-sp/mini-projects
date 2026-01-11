@@ -1,0 +1,219 @@
+body{
+    background-color:rgb(30, 30, 32);
+}
+.about{
+    color: white;
+    padding-left: 15px;
+    text-decoration: none;
+
+}
+.store{
+    color: white;
+    padding-left: 19px;
+    text-decoration: none;
+}
+.gmail{
+    color: white;
+    padding-left: 1150px;
+    text-decoration: none;
+
+      
+}
+.images{
+    color: white;
+    padding-left: 10px;
+    text-decoration: none;
+}
+
+.start{
+    margin-top: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+
+}
+/* .sha{
+    width: 10px;
+    height: 10px;
+    border: 10px solid red;
+    border-radius: 360%;
+    padding-left: 100px;
+    text-decoration: none; */
+/* } */
+
+h1{
+    font-size: 100px;
+    color: white;
+    padding-left: 600px;
+    padding-top: 55px;
+
+}
+.google{
+    width: 100px;
+    height: 100px;
+    padding-top: 10px;
+}
+
+
+.bar form input{
+    width: 500px;
+    height: 45px;
+    background-color: rgb(105, 106, 106);
+    border: solid;
+    border-radius: 80px;
+    padding-left: 260px;
+    margin-left: 369px;
+    margin-top: 163px;
+    border-style: none;
+}
+.boxes{
+    margin-top: 30px;
+    margin-left: 630px;
+}
+.boxes form button{
+    width: 120px;
+    height: 35px;
+    text-align: center;
+    border-radius: 5px;
+    border-style: none;
+    margin: 5px;
+    background-color: rgb(105, 106, 106);
+    color: white;
+    cursor: pointer;
+}
+
+p{
+    font-size: 14px;
+    color: rgba(168, 163, 163, 0.944);
+    margin-left: 500px;
+}
+.language{
+    margin-left: 608px;
+    margin-top: -32px;
+}
+.aa{
+    color: rgb(93, 160, 233);
+    padding: 5px;
+    font-size: small;
+    text-decoration: none;
+}
+.bb{
+    color: rgb(93, 160, 233);
+    padding: 5px;
+    font-size: small;
+    text-decoration: none;
+
+}
+.cc{
+    color: rgb(93, 160, 233);
+    padding: 5px;
+    font-size: small;
+    text-decoration: none;
+
+}
+.dd{
+    color: rgb(93, 160, 233);
+    padding: 5px;
+    font-size: small;
+    text-decoration: none;
+
+}
+.ee{
+    color: rgb(93, 160, 233);
+    padding: 5px;
+    font-size: small;
+    text-decoration: none;
+
+}
+.ff{
+    color: rgb(93, 160, 233);
+    padding: 5px;
+    font-size: small;
+    text-decoration: none;
+
+}
+.gg{
+    color: rgb(93, 160, 233);
+    padding: 5px;
+    font-size: small;
+    text-decoration: none;
+
+}
+.hh{
+    color: rgb(93, 160, 233);
+    padding: 5px;
+    font-size: small;
+    text-decoration: none;
+
+}
+.ii{
+    color: rgb(93, 160, 233);
+    padding: 5px;
+    font-size: small;
+    text-decoration: none;
+
+}
+.in{
+    color: white;
+    font-size: 17px;
+    margin-inline-start:15px ;
+    margin-top: 240px;
+    padding-top: 15px;
+     font-family: Arial, Helvetica, sans-serif;
+     font-size: 15px;
+
+}
+.india{
+    background-color: rgb(64, 63, 63);
+    width: 100%;
+    height: 50px;
+    margin-top: -26px;
+    box-shadow: 0px 1px rgb(162, 159, 159);
+    
+    
+}
+.ad{
+
+    text-decoration: none;
+    padding: 12px;
+    background-color:rgb(64, 63, 63);
+    height: 40px;
+    margin-top: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+
+}
+.adv{
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+.bus{
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+
+}
+.how{
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    
+}
+.pri{
+     color: white;
+    text-decoration: none;
+    padding-left: 935px;
+    
+}
+.ter{
+     color: white;
+    text-decoration: none;
+    padding-left: 20px;
+    
+}
+.set{
+     color: white;
+    text-decoration: none;
+    padding-left: 20px;
+    
+}
